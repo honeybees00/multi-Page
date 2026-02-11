@@ -1,0 +1,12 @@
+.vscode/*
+!.vscode/extension.json
+.idea
+.DS_Store
+*.suo
+*.ntvs
+*.njs[prj
+*.sln
+*.sw]
+.env
+vite_base_token="ugzptqatywysefonuqip"
+vite_base_url="https://ugzptqatywysefonuqip.supabase.co"
